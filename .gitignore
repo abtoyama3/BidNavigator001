@@ -1,3 +1,6 @@
 .next/
 node_modules/.env.local
 .env.local
+node_modules/
+AppData/
+*.jtx
